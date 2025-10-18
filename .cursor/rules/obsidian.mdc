@@ -1,0 +1,5 @@
+---
+alwaysApply: true
+---
+
+This is an obsidian plugin written in typescript. Using the build script it is complied into javascript to be used within obsidian.
