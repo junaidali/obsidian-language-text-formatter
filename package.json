@@ -1,0 +1,28 @@
+{
+  "name": "obsidian-language-text-formatter",
+  "version": "1.0.0",
+  "description": "Automatically format text in different languages with custom HTML wrapping",
+  "main": "main.js",
+  "scripts": {
+    "build": "tsc --noEmitOnError false",
+    "build:watch": "tsc --watch --noEmitOnError false",
+    "clean": "rm -f main.js",
+    "prepare": "husky install",
+    "pre-commit": "npm run build && git add main.js"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "husky": "^8.0.0",
+    "obsidian-typings": "^4.43.0",
+    "typescript": "^5.0.0"
+  },
+  "keywords": [
+    "obsidian",
+    "plugin",
+    "language",
+    "formatter",
+    "typescript"
+  ],
+  "author": "Junaid Ali",
+  "license": "MIT"
+}

@@ -1,0 +1,10 @@
+#!/usr/bin/env sh
+. "$(dirname -- "$0")/_/husky.sh"
+
+echo "🔨 Building plugin before commit..."
+npm run build
+
+echo "📦 Adding compiled main.js to commit..."
+git add main.js
+
+echo "✅ Pre-commit hook completed successfully!"

@@ -1,0 +1,10 @@
+{
+	"id": "language-text-formatter",
+	"name": "Language Text Formatter",
+	"version": "1.0.0",
+	"minAppVersion": "0.15.0",
+	"description": "Automatically format text in different languages with custom HTML wrapping. Supports Arabic, Hebrew, Chinese, Japanese, Korean, Thai, and custom languages.",
+	"author": "Junaid Ali",
+	"authorUrl": "https://github.com/junaidali/obsidian-language-text-formatter",
+	"isDesktopOnly": false
+}
